@@ -1,0 +1,21 @@
+{
+  "name": "bmi-calculator",
+  "version": "1.0.0",
+  "description": "TypeScript製のBMI計算CLIツール。学習用です。",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "keywords": [],
+  "author": "uya0526-design",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.7"
+  }
+}
